@@ -108,6 +108,12 @@ These commands live in `.claude/commands/` and can be invoked with `/`:
 | `/promote-to-governed-state <proposal-id>` | Apply an approved proposal to the correct surface |
 | `/stage-evidence [tag]` | Stage Supabase export into evidence/ and prepared-context/ |
 | `/memory-audit` | Run a full pipeline and Tier C leak audit |
+| `/govern-stub-surface <surface>` | Populate a stub governed-state surface via synthesis-to-proposal flow |
+| `/synthesize-evidence [tag]` | Synthesize evidence/ and pending-review items into synthesis docs |
+| `/weekly-review` | Weekly cadence: pipeline health, stale items, open loops, action plan |
+| `/pack-context <session-type>` | Generate an optimized, prompt-cacheable context pack for a session type |
+| `/fill-open-loops [domain]` | Interactively populate and triage brewmind-open-loops.md |
+| `/govern-cursor-rules` | Audit .cursor/rules/ against governed state; propose synchronized updates |
 
 ## Available Agents
 
@@ -119,6 +125,7 @@ These agents live in `.claude/agents/` and can be invoked via the Agent tool:
 | `evidence-stager` | Read + Write (evidence/ + prepared-context/ only) | Stages and synthesizes evidence |
 | `memory-auditor` | Read-only | Monthly hygiene audit; finds Tier C leaks |
 | `dev-hygiene` | Read + Write + Bash | Doctor check, batch workers, mode checklists — one command for repo health |
+| `synthesis-generator` | Read + Write (prepared-context/ only) + Bash | Synthesizes evidence clusters into promotion-ready documents using Claude API with prompt caching |
 
 ## Agent Modes
 
