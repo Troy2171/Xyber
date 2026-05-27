@@ -24,3 +24,12 @@ Thumbs.db
 
 # Personal Claude preferences (not shared)
 CLAUDE.local.md
+
+# LangGraph
+langgraph/__pycache__/
+langgraph/**/__pycache__/
+langgraph/**/*.pyc
+langgraph/*.pyc
+langgraph/checkpoints.db
+langgraph/*.db
+langgraph/.env
